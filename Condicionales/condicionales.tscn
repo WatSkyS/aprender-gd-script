@@ -1,0 +1,54 @@
+[gd_scene load_steps=10 format=3 uid="uid://dqrygkhfbxdmr"]
+
+[ext_resource type="Script" uid="uid://wh6irawyscx7" path="res://Condicionales/introduccion_if.gd" id="1_w6bin"]
+[ext_resource type="Script" uid="uid://dqdxj6nqixbob" path="res://Condicionales/estructura_else.gd" id="2_y2b74"]
+[ext_resource type="Script" uid="uid://dd4h21nkmihwh" path="res://Condicionales/operador_ternario.gd" id="3_lcgfp"]
+[ext_resource type="Script" uid="uid://3uoamx4oii4" path="res://Condicionales/operadorand.gd" id="4_p6ju7"]
+[ext_resource type="Script" uid="uid://baa7b8k2eq4jm" path="res://Condicionales/operador_or.gd" id="5_x28fh"]
+[ext_resource type="Script" uid="uid://drvccwsctdo55" path="res://Condicionales/operador_not.gd" id="6_jug0k"]
+[ext_resource type="Script" uid="uid://no6gbkua8g8q" path="res://Condicionales/estructura_elif.gd" id="7_cb6fy"]
+[ext_resource type="Script" uid="uid://dv2cjssbtw06v" path="res://Condicionales/i_fanidado.gd" id="8_f45df"]
+[ext_resource type="Script" uid="uid://657s7en0eemg" path="res://Condicionales/match.gd" id="9_x7a6s"]
+
+[node name="Condicionales" type="Node2D"]
+
+[node name="IntroduccionIF" type="Node2D" parent="."]
+script = ExtResource("1_w6bin")
+opcion = 2
+valor = 10.0
+
+[node name="EstructuraElse" type="Node2D" parent="."]
+script = ExtResource("2_y2b74")
+numero = 15
+edad = 17
+
+[node name="OperadorTernario" type="Node2D" parent="."]
+script = ExtResource("3_lcgfp")
+numero = 5
+
+[node name="OperadorAnd" type="Node2D" parent="."]
+script = ExtResource("4_p6ju7")
+num1 = 15
+num2 = 5
+
+[node name="OperadorOr" type="Node2D" parent="."]
+script = ExtResource("5_x28fh")
+promedio = 15.0
+deportista = "No"
+
+[node name="OperadorNot" type="Node2D" parent="."]
+script = ExtResource("6_jug0k")
+edad = 20
+
+[node name="EstructuraElif" type="Node2D" parent="."]
+script = ExtResource("7_cb6fy")
+num1 = 10.0
+num2 = 2.0
+operacion = 3
+
+[node name="IFanidado" type="Node2D" parent="."]
+script = ExtResource("8_f45df")
+n_libros = 6
+
+[node name="Match" type="Node2D" parent="."]
+script = ExtResource("9_x7a6s")

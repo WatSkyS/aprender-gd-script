@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://dre4xagk6etyg"]
+
+[node name="Ciclos" type="Node2D"]
+
+[node name="CicloWhile" type="Node2D" parent="."]

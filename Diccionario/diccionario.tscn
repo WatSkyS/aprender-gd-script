@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://drgs2t44j7epy"]
+
+[ext_resource type="Script" uid="uid://cw437xu38pyti" path="res://Diccionario/trabajar_con_diccionarios.gd" id="1_dlpe6"]
+
+[node name="Diccionario" type="Node2D"]
+
+[node name="TrabajarConDiccionarios" type="Node2D" parent="."]
+script = ExtResource("1_dlpe6")

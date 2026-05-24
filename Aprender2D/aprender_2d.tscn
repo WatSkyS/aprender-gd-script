@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3 uid="uid://bjiyv2m5iaf6d"]
+
+[ext_resource type="Script" uid="uid://bbkgd6ih74rva" path="res://Aprender2D/aprender_2d.gd" id="1_q0c25"]
+[ext_resource type="Script" uid="uid://w550orl4h0wq" path="res://Aprender2D/aprender_string.gd" id="2_s4u27"]
+[ext_resource type="Script" uid="uid://ck03oxhwit514" path="res://Aprender2D/aprender_booleano.gd" id="3_g01tg"]
+
+[node name="Aprender2D" type="Node2D"]
+script = ExtResource("1_q0c25")
+
+[node name="AprenderString" type="Node2D" parent="."]
+script = ExtResource("2_s4u27")
+
+[node name="AprenderBooleano" type="Node2D" parent="."]
+script = ExtResource("3_g01tg")
+velocidad = 15.0

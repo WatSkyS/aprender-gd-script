@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://cme72uo5sp80t"]
+
+[ext_resource type="Script" uid="uid://cbivfqflauth4" path="res://Metodos/trabajar_con_metodos.gd" id="1_im2m3"]
+[ext_resource type="Script" uid="uid://cuii18xufh1xu" path="res://Metodos/metodo_con_parametro.gd" id="2_ssojn"]
+[ext_resource type="Script" uid="uid://cly8o37cuisgq" path="res://Metodos/metodos_regresan_valores.gd" id="3_gbaqc"]
+
+[node name="Metodos" type="Node2D"]
+
+[node name="TrabajarConMetodos" type="Node2D" parent="."]
+script = ExtResource("1_im2m3")
+
+[node name="MetodoConParametro" type="Node2D" parent="."]
+script = ExtResource("2_ssojn")
+
+[node name="MetodosRegresanValores" type="Node2D" parent="."]
+script = ExtResource("3_gbaqc")
